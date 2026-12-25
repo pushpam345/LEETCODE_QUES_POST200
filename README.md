@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0461-hamming-distance](https://github.com/pushpam345/LEETCODE_QUES_POST200/tree/master/0461-hamming-distance) |
 | [0476-number-complement](https://github.com/pushpam345/LEETCODE_QUES_POST200/tree/master/0476-number-complement) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/pushpam345/LEETCODE_QUES_POST200/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+| [2425-bitwise-xor-of-all-pairings](https://github.com/pushpam345/LEETCODE_QUES_POST200/tree/master/2425-bitwise-xor-of-all-pairings) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/pushpam345/LEETCODE_QUES_POST200/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/pushpam345/LEETCODE_QUES_POST200/tree/master/3514-number-of-unique-xor-triplets-ii) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/pushpam345/LEETCODE_QUES_POST200/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/pushpam345/LEETCODE_QUES_POST200/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/pushpam345/LEETCODE_QUES_POST200/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2029-stone-game-ix](https://github.com/pushpam345/LEETCODE_QUES_POST200/tree/master/2029-stone-game-ix) |
+| [2425-bitwise-xor-of-all-pairings](https://github.com/pushpam345/LEETCODE_QUES_POST200/tree/master/2425-bitwise-xor-of-all-pairings) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/pushpam345/LEETCODE_QUES_POST200/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/pushpam345/LEETCODE_QUES_POST200/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3483-unique-3-digit-even-numbers](https://github.com/pushpam345/LEETCODE_QUES_POST200/tree/master/3483-unique-3-digit-even-numbers) |
@@ -275,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1025-divisor-game](https://github.com/pushpam345/LEETCODE_QUES_POST200/tree/master/1025-divisor-game) |
+| [2425-bitwise-xor-of-all-pairings](https://github.com/pushpam345/LEETCODE_QUES_POST200/tree/master/2425-bitwise-xor-of-all-pairings) |
 ## Game Theory
 |  |
 | ------- |
