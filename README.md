@@ -132,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3718-smallest-missing-multiple-of-k](https://github.com/pushpam345/LEETCODE_QUES_POST200/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/pushpam345/LEETCODE_QUES_POST200/tree/master/3731-find-missing-elements) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/pushpam345/LEETCODE_QUES_POST200/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/pushpam345/LEETCODE_QUES_POST200/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/pushpam345/LEETCODE_QUES_POST200/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/pushpam345/LEETCODE_QUES_POST200/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/pushpam345/LEETCODE_QUES_POST200/tree/master/3876-construct-uniform-parity-array-ii) |
@@ -175,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3483-unique-3-digit-even-numbers](https://github.com/pushpam345/LEETCODE_QUES_POST200/tree/master/3483-unique-3-digit-even-numbers) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/pushpam345/LEETCODE_QUES_POST200/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/pushpam345/LEETCODE_QUES_POST200/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/pushpam345/LEETCODE_QUES_POST200/tree/master/3842-toggle-light-bulbs) |
 | [3934-smallest-unique-subarray](https://github.com/pushpam345/LEETCODE_QUES_POST200/tree/master/3934-smallest-unique-subarray) |
 ## Sorting
 |  |
@@ -190,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/pushpam345/LEETCODE_QUES_POST200/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3536-maximum-product-of-two-digits](https://github.com/pushpam345/LEETCODE_QUES_POST200/tree/master/3536-maximum-product-of-two-digits) |
 | [3731-find-missing-elements](https://github.com/pushpam345/LEETCODE_QUES_POST200/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/pushpam345/LEETCODE_QUES_POST200/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/pushpam345/LEETCODE_QUES_POST200/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Stack
 |  |
@@ -301,6 +304,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0682-baseball-game](https://github.com/pushpam345/LEETCODE_QUES_POST200/tree/master/0682-baseball-game) |
+| [3842-toggle-light-bulbs](https://github.com/pushpam345/LEETCODE_QUES_POST200/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/pushpam345/LEETCODE_QUES_POST200/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Prefix Sum
 |  |
